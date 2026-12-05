@@ -3,7 +3,7 @@
 A small data-science project that predicts whether a Portuguese "Vinho Verde" wine is of good quality from its physicochemical properties, using classification (k-Nearest Neighbors and a comparison model).
 
 ## Project goal
-Placeholder: project goal to be refined in the proposal.
+Goal (proposal branch): classify wines as good (quality >= 7) or not good using KNN and Random Forest.
 
 ## Repository structure
 - `README.md` - project overview
