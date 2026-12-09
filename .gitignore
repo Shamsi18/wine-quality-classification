@@ -10,5 +10,3 @@ venv/
 .vscode/
 .idea/
 
-# Raw data is downloaded from UCI, not committed (see data/README.md)
-data/raw/*.csv
